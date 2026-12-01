@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gowin-synthesis-project>
+<Project>
+    <Version>beta</Version>
+    <Device id="GW1NR-9C" package="QFN88P" speed="6" partNumber="GW1NR-LV9QN88PC6/I5"/>
+    <FileList>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\button_mmio.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\buzzer_mmio.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_alu.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_branch_predict.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_compressed_decoder.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_controller.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_core.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_counter.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_cs_registers.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_csr.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_decoder.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_dummy_instr.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_ex_block.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_fetch_fifo.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_icache.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_id_stage.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_if_stage.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_load_store_unit.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_lockstep.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_multdiv_fast.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_multdiv_slow.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_pkg.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_pmp.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_prefetch_buffer.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_register_file_ff.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_register_file_fpga.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_register_file_latch.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_system_top.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_top.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_tracer_pkg.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\ibex_wb_stage.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\led_7_seg_mmio.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\prim_buf.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\prim_clock_gating.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\servo_mmio.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\stepper_mmio.v" type="verilog"/>
+        <File path="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\src\uart_mmio.v" type="verilog"/>
+    </FileList>
+    <OptionList>
+        <Option type="disable_insert_pad" value="0"/>
+        <Option type="global_freq" value="50.000"/>
+        <Option type="looplimit" value="2000"/>
+        <Option type="output_file" value="D:\Gowin\Gowin_V1.9.11.03_Education_x64\IDE\bin\FPGA\HTS_N12_11_5\impl\gwsynthesis\HTS.vg"/>
+        <Option type="print_all_synthesis_warning" value="0"/>
+        <Option type="ram_rw_check" value="0"/>
+        <Option type="vcc" value="1.2"/>
+        <Option type="verilog_language" value="verilog-2001"/>
+        <Option type="vhdl_language" value="vhdl-1993"/>
+    </OptionList>
+</Project>

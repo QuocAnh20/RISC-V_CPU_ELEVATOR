@@ -1,0 +1,1091 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/ModelSim
+vbutton_mmio
+Z1 DXx6 sv_std 3 std 0 22 VYECXdT12H8WgbUP_5Y6:3
+Z2 !s110 1794151096
+!i10b 1
+!s100 Qj[JY8EbLzPTgFVE5L:Hj2
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I^=hmo^95a@>=goi4O]bIG2
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+S1
+R0
+Z5 w1793833312
+8./button_mmio.v
+F./button_mmio.v
+!i122 16
+L0 14 53
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z7 !s108 1794151095.000000
+Z8 !s107 ./tb_button.v|./button_mmio.v|
+Z9 !s90 -reportprogress|300|-sv|-work|work|./button_mmio.v|./tb_button.v|
+!i113 1
+Z10 o-sv -work work
+Z11 tCvgOpt 0
+vbuzzer_mmio
+R1
+Z12 !s110 1794151491
+!i10b 1
+!s100 9`@gfX4:]R^fiWo>CWR=]2
+R3
+IG[@c2;0nmRoS8i4YK4Og:1
+R4
+S1
+R0
+R5
+8./buzzer_mmio.v
+F./buzzer_mmio.v
+!i122 17
+L0 13 48
+R6
+r1
+!s85 0
+31
+Z13 !s108 1794151491.000000
+Z14 !s107 ./tb_buzzer.v|./buzzer_mmio.v|
+Z15 !s90 -reportprogress|300|-sv|-work|work|./buzzer_mmio.v|./tb_buzzer.v|
+!i113 1
+R10
+R11
+vibex_alu
+R1
+Z16 !s110 1794017984
+!i10b 1
+!s100 dR;M[fLbbNmo[XINVXkMX3
+R3
+IRgYIC?Id@_5Y6lfeRe59e2
+R4
+S1
+R0
+R5
+8src/ibex_alu.v
+Fsrc/ibex_alu.v
+!i122 15
+L0 1 889
+R6
+r1
+!s85 0
+31
+Z17 !s108 1794017983.000000
+Z18 !s107 ./tb_ibex_system_top.v|./ibex_system_top.v|./servo_mmio.v|./buzzer_mmio.v|./stepper_mmio.v|./uart_mmio.v|./button_mmio.v|./led_7_seg_mmio.v|src/prim_clock_gating.v|src/prim_buf.v|src/ibex_wb_stage.v|src/ibex_top.v|src/ibex_register_file_latch.v|src/ibex_register_file_fpga.v|src/ibex_register_file_ff.v|src/ibex_prefetch_buffer.v|src/ibex_pmp.v|src/ibex_multdiv_slow.v|src/ibex_multdiv_fast.v|src/ibex_lockstep.v|src/ibex_load_store_unit.v|src/ibex_if_stage.v|src/ibex_id_stage.v|src/ibex_icache.v|src/ibex_fetch_fifo.v|src/ibex_ex_block.v|src/ibex_dummy_instr.v|src/ibex_decoder.v|src/ibex_csr.v|src/ibex_cs_registers.v|src/ibex_counter.v|src/ibex_core.v|src/ibex_controller.v|src/ibex_compressed_decoder.v|src/ibex_branch_predict.v|src/ibex_alu.v|src/ibex_pkg.v|
+Z19 !s90 -reportprogress|300|-sv|-work|work|+incdir+src|src/ibex_pkg.v|src/ibex_alu.v|src/ibex_branch_predict.v|src/ibex_compressed_decoder.v|src/ibex_controller.v|src/ibex_core.v|src/ibex_counter.v|src/ibex_cs_registers.v|src/ibex_csr.v|src/ibex_decoder.v|src/ibex_dummy_instr.v|src/ibex_ex_block.v|src/ibex_fetch_fifo.v|src/ibex_icache.v|src/ibex_id_stage.v|src/ibex_if_stage.v|src/ibex_load_store_unit.v|src/ibex_lockstep.v|src/ibex_multdiv_fast.v|src/ibex_multdiv_slow.v|src/ibex_pmp.v|src/ibex_prefetch_buffer.v|src/ibex_register_file_ff.v|src/ibex_register_file_fpga.v|src/ibex_register_file_latch.v|src/ibex_top.v|src/ibex_wb_stage.v|src/prim_buf.v|src/prim_clock_gating.v|./led_7_seg_mmio.v|./button_mmio.v|./uart_mmio.v|./stepper_mmio.v|./buzzer_mmio.v|./servo_mmio.v|./ibex_system_top.v|./tb_ibex_system_top.v|
+!i113 1
+R10
+Z20 !s92 -sv -work work +incdir+src
+R11
+vibex_branch_predict
+R1
+R16
+!i10b 1
+!s100 dQ?ojcTEd:9L`UQPd@dWX1
+R3
+I?9TKVz62flc1?o:4H@bh:2
+R4
+S1
+R0
+R5
+8src/ibex_branch_predict.v
+Fsrc/ibex_branch_predict.v
+!i122 15
+L0 1 56
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_compressed_decoder
+R1
+R16
+!i10b 1
+!s100 J7:5GD0^]zcDJnmi8`[N[2
+R3
+IUMdBL<@ZWB^YAlYT5TJXk1
+R4
+S1
+R0
+R5
+8src/ibex_compressed_decoder.v
+Fsrc/ibex_compressed_decoder.v
+!i122 15
+L0 1 512
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_controller
+R1
+R16
+!i10b 1
+!s100 @?L^_E2OZI8YZ@eUzTlAJ2
+R3
+I]W9ZXOdg35M<eWdPNd<a]2
+R4
+S1
+R0
+R5
+8src/ibex_controller.v
+Fsrc/ibex_controller.v
+!i122 15
+L0 1 601
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_core
+R1
+R16
+!i10b 1
+!s100 kbec>>i?zI9NfB3>HWi4^3
+R3
+I_z[F_[Tf3RY:BH7HR[BgY0
+R4
+S1
+R0
+R5
+8src/ibex_core.v
+Fsrc/ibex_core.v
+!i122 15
+L0 1 982
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_counter
+R1
+R16
+!i10b 1
+!s100 FZN=?d[P]kXi9o8g4Qn>O0
+R3
+IJz7kIC=HVRKIg[=PKMEKX3
+R4
+S1
+R0
+R5
+8src/ibex_counter.v
+Fsrc/ibex_counter.v
+!i122 15
+L0 1 87
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_cs_registers
+R1
+R16
+!i10b 1
+!s100 Je2N574i>IZ>@gYBlacYQ2
+R3
+IT1[5eLEOlg[bJeA]C]9W_3
+R4
+S1
+R0
+R5
+8src/ibex_cs_registers.v
+Fsrc/ibex_cs_registers.v
+!i122 15
+L0 1 1265
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_csr
+R1
+R16
+!i10b 1
+!s100 J0GAR7][FSE0Dn3JcWQ2A2
+R3
+IM8W4Z]8H705e:>Sk^@niQ0
+R4
+S1
+R0
+R5
+8src/ibex_csr.v
+Fsrc/ibex_csr.v
+!i122 15
+L0 1 39
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_decoder
+R1
+R16
+!i10b 1
+!s100 RJET<e?P1jA=IHA0n=IcL3
+R3
+IS39gzH[oj^z1;@aGd37131
+R4
+S1
+R0
+R5
+8src/ibex_decoder.v
+Fsrc/ibex_decoder.v
+!i122 15
+L0 1 905
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_dummy_instr
+R1
+R16
+!i10b 1
+!s100 ^5An3_66OY^TC_em`UP:U0
+R3
+I1WU9V;FY:Iz_zKF<Xb6Mb1
+R4
+S1
+R0
+R5
+8src/ibex_dummy_instr.v
+Fsrc/ibex_dummy_instr.v
+!i122 15
+L0 1 114
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_ex_block
+R1
+R16
+!i10b 1
+!s100 edfnOi2[9HX<cDWEDPYGe1
+R3
+IgdnPQEnPlShQBZhW>KM]c1
+R4
+S1
+R0
+R5
+8src/ibex_ex_block.v
+Fsrc/ibex_ex_block.v
+!i122 15
+L0 1 174
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_fetch_fifo
+R1
+R16
+!i10b 1
+!s100 Ij<c@:?BNSVOIjlD@O?CC0
+R3
+IGfgV>bW6^[0HlkoRE71;N1
+R4
+S1
+R0
+R5
+8src/ibex_fetch_fifo.v
+Fsrc/ibex_fetch_fifo.v
+!i122 15
+L0 1 166
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_icache
+R1
+R16
+!i10b 1
+!s100 k]OQf;`fm_`b22b?ZD5VM2
+R3
+ICgeh3f_43_`gD;L[_Xj_43
+R4
+S1
+R0
+R5
+8src/ibex_icache.v
+Fsrc/ibex_icache.v
+!i122 15
+L0 1 978
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_id_stage
+R1
+R16
+!i10b 1
+!s100 ziG>4EH:_fRFFecHMVFPB1
+R3
+I^0=;QGT>kh4`j6G_YNbh93
+R4
+S1
+R0
+R5
+8src/ibex_id_stage.v
+Fsrc/ibex_id_stage.v
+!i122 15
+L0 1 787
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_if_stage
+R1
+R16
+!i10b 1
+!s100 mzXc5N9lo^:_G>C>egII71
+R3
+IUA228Lh3l?O:SQkJ4VMkn1
+R4
+S1
+R0
+R5
+8src/ibex_if_stage.v
+Fsrc/ibex_if_stage.v
+!i122 15
+L0 1 624
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_load_store_unit
+R1
+R16
+!i10b 1
+!s100 `UM@Hzb5NheOcgY?1K93l1
+R3
+ImI8<0385UHJ<iCN:M4H013
+R4
+S1
+R0
+R5
+8src/ibex_load_store_unit.v
+Fsrc/ibex_load_store_unit.v
+!i122 15
+L0 1 425
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_lockstep
+R1
+R16
+!i10b 1
+!s100 ]BaWbHC_d`nQCI0]mH0Qb1
+R3
+I9>[MUBaH6Q=5@fCAOMa4R3
+R4
+S1
+R0
+R5
+8src/ibex_lockstep.v
+Fsrc/ibex_lockstep.v
+!i122 15
+L0 1 564
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_multdiv_fast
+R1
+R16
+!i10b 1
+!s100 0H<G74hoSLi0H04b@9>mX0
+R3
+If7_@H2k71O<H[?8@1V[jf3
+R4
+S1
+R0
+R5
+8src/ibex_multdiv_fast.v
+Fsrc/ibex_multdiv_fast.v
+!i122 15
+L0 1 404
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_multdiv_slow
+R1
+R16
+!i10b 1
+!s100 B9FEVXRldWB9h5;`eEOHP2
+R3
+IPSND_6DPczMkOJ;J<Hz>B1
+R4
+S1
+R0
+R5
+8src/ibex_multdiv_slow.v
+Fsrc/ibex_multdiv_slow.v
+!i122 15
+L0 1 285
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_pmp
+R1
+R16
+!i10b 1
+!s100 QD]z?f21LL8FoRHk2nEJ20
+R3
+IVU?_NiL=a7WDOSeLmKLdQ2
+R4
+S1
+R0
+R5
+8src/ibex_pmp.v
+Fsrc/ibex_pmp.v
+!i122 15
+L0 1 164
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_prefetch_buffer
+R1
+R16
+!i10b 1
+!s100 @lIZPME2OzJD_0c>@>I1H2
+R3
+I^YAKSd_X@7]O3Zd2bSNHA1
+R4
+S1
+R0
+R5
+8src/ibex_prefetch_buffer.v
+Fsrc/ibex_prefetch_buffer.v
+!i122 15
+L0 1 167
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_register_file_ff
+R1
+R16
+!i10b 1
+!s100 KmOG>AQ1ihnlT<7MCm=_E1
+R3
+I[Z[h<O<:ZgWYUeAIENgMf1
+R4
+S1
+R0
+R5
+8src/ibex_register_file_ff.v
+Fsrc/ibex_register_file_ff.v
+!i122 15
+L0 1 85
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_register_file_fpga
+R1
+R16
+!i10b 1
+!s100 6_<9F]oh8Qe^AD2YFOYl[2
+R3
+Ima_VzB66_95RI4IIZ2Xd=3
+R4
+S1
+R0
+R5
+8src/ibex_register_file_fpga.v
+Fsrc/ibex_register_file_fpga.v
+!i122 15
+L0 1 55
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_register_file_latch
+R1
+R16
+!i10b 1
+!s100 f<Pka1zjP0B@=kkGQU`M40
+R3
+IMTICo7Tb_aKDnmYlA`H__2
+R4
+S1
+R0
+R5
+8src/ibex_register_file_latch.v
+Fsrc/ibex_register_file_latch.v
+!i122 15
+L0 1 132
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_system_top
+R1
+Z21 !s110 1794017985
+!i10b 1
+!s100 `4c:1D@cHoz[9iP2RR=jk2
+R3
+IjzU3Y1TAXXCS;UAX1_EF>0
+R4
+S1
+R0
+w1793834830
+8./ibex_system_top.v
+F./ibex_system_top.v
+!i122 15
+L0 20 472
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_top
+R1
+R16
+!i10b 1
+!s100 EcV5ehP9hk3fRJGFI<z050
+R3
+IR_7XNb5QWUoIB3BUkg:2^2
+R4
+S1
+R0
+R5
+8src/ibex_top.v
+Fsrc/ibex_top.v
+!i122 15
+L0 1 895
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vibex_wb_stage
+R1
+R16
+!i10b 1
+!s100 3c2=0h:GTDNSVD@hkSafY0
+R3
+I[@YX:c`zWk830;YSZiD`E1
+R4
+S1
+R0
+R5
+8src/ibex_wb_stage.v
+Fsrc/ibex_wb_stage.v
+!i122 15
+L0 1 189
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vled_7_seg_mmio
+R1
+Z22 !s110 1794151742
+!i10b 1
+!s100 RRORREgOY2@`IilPm6;W23
+R3
+IF5bOTHjKTLTAdYa^1WW;S1
+R4
+S1
+R0
+R5
+8./led_7_seg_mmio.v
+F./led_7_seg_mmio.v
+!i122 18
+L0 1 17
+R6
+r1
+!s85 0
+31
+Z23 !s108 1794151742.000000
+Z24 !s107 ./tb_led7seg.v|./led_7_seg_mmio.v|
+Z25 !s90 -reportprogress|300|-sv|-work|work|./led_7_seg_mmio.v|./tb_led7seg.v|
+!i113 1
+R10
+R11
+vprim_buf
+R1
+R21
+!i10b 1
+!s100 _@Wb?k?T7`4C@4WiJOzOU0
+R3
+I7TX^TjH9UIYUgV^1N4U0@1
+R4
+S1
+R0
+R5
+8src/prim_buf.v
+Fsrc/prim_buf.v
+!i122 15
+L0 1 11
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vprim_clock_gating
+R1
+R21
+!i10b 1
+!s100 _[DF1E2@eG[27472lZICT0
+R3
+I^W<>;:JnC8TBkz;;eg9TF3
+R4
+S1
+R0
+R5
+8src/prim_clock_gating.v
+Fsrc/prim_clock_gating.v
+!i122 15
+L0 1 15
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vservo_mmio
+R1
+Z26 !s110 1794152268
+!i10b 1
+!s100 LdOML4Io251jJBBYGeSPI0
+R3
+I8KJIhM@iFL=NRo2OUo^XU0
+R4
+S1
+R0
+R5
+8./servo_mmio.v
+F./servo_mmio.v
+!i122 20
+L0 17 100
+R6
+r1
+!s85 0
+31
+Z27 !s108 1794152268.000000
+Z28 !s107 ./tb_servo.v|./servo_mmio.v|
+Z29 !s90 -reportprogress|300|-sv|-work|work|./servo_mmio.v|./tb_servo.v|
+!i113 1
+R10
+R11
+vstepper_mmio
+R1
+Z30 !s110 1794151989
+!i10b 1
+!s100 >:KhO_=cEYY0UeNgWEckY1
+R3
+Id?eh?Loi0OD?3XknlQ6X02
+R4
+S1
+R0
+R5
+8./stepper_mmio.v
+F./stepper_mmio.v
+!i122 19
+L0 3 109
+R6
+r1
+!s85 0
+31
+Z31 !s108 1794151988.000000
+Z32 !s107 ./tb_motor.v|./stepper_mmio.v|
+Z33 !s90 -reportprogress|300|-sv|-work|work|./stepper_mmio.v|./tb_motor.v|
+!i113 1
+R10
+R11
+vtb_button
+R1
+R2
+!i10b 1
+!s100 UE=N7RfCC>R<[:I]72zBL0
+R3
+Iz_Y4YdkdFLaC4_T>VIW[C0
+R4
+S1
+R0
+R5
+8./tb_button.v
+F./tb_button.v
+!i122 16
+L0 4 43
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+R11
+vtb_buzzer
+R1
+R12
+!i10b 1
+!s100 k8]9_L2D2fQ00YV[O8hMG0
+R3
+I0cOOem<PO9^3Yf?ThO;Ib2
+R4
+S1
+R0
+R5
+8./tb_buzzer.v
+F./tb_buzzer.v
+!i122 17
+L0 3 40
+R6
+r1
+!s85 0
+31
+R13
+R14
+R15
+!i113 1
+R10
+R11
+vtb_ibex_system_top
+R1
+R21
+!i10b 1
+!s100 L>NeP9jACE16Y3kB@V:VH3
+R3
+IXUQf><eXXJ^?8D2OOlFJ90
+R4
+S1
+R0
+w1793834870
+8./tb_ibex_system_top.v
+F./tb_ibex_system_top.v
+!i122 15
+L0 5 236
+R6
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 1
+R10
+R20
+R11
+vtb_led7seg
+R1
+R22
+!i10b 1
+!s100 =22Cef3CLCcGM]9Jf0CQX0
+R3
+I5;P5hNj_;T8?UX2GP[bM23
+R4
+S1
+R0
+R5
+8./tb_led7seg.v
+F./tb_led7seg.v
+!i122 18
+L0 3 23
+R6
+r1
+!s85 0
+31
+R23
+R24
+R25
+!i113 1
+R10
+R11
+vtb_motor
+R1
+R30
+!i10b 1
+!s100 NEMBW?4_n]=IEGfi0=kL`2
+R3
+IDggMbQ5?5m;6`65?gT2`_2
+R4
+S1
+R0
+R5
+8./tb_motor.v
+F./tb_motor.v
+!i122 19
+L0 3 85
+R6
+r1
+!s85 0
+31
+R31
+R32
+R33
+!i113 1
+R10
+R11
+vtb_servo
+R1
+R26
+!i10b 1
+!s100 c]fd:hDa^@nmd9SGhE`]W2
+R3
+IoW=AA>Qk_N^6ca]P?lFFg3
+R4
+S1
+R0
+w1793873646
+8./tb_servo.v
+F./tb_servo.v
+!i122 20
+L0 3 81
+R6
+r1
+!s85 0
+31
+R27
+R28
+R29
+!i113 1
+R10
+R11
+vtb_uart
+R1
+Z34 !s110 1794153008
+!i10b 1
+!s100 =Xni1[zHzi;Hn@cga]:mC3
+R3
+I3b6^K3`5jH[b9ISMILLWQ3
+R4
+S1
+R0
+R5
+8tb_uart.v
+Ftb_uart.v
+!i122 21
+L0 3 62
+R6
+r1
+!s85 0
+31
+Z35 !s108 1794153008.000000
+!s107 uart_mmio.v|tb_uart.v|
+Z36 !s90 -reportprogress|300|-sv|tb_uart.v|uart_mmio.v|
+!i113 1
+o-sv
+R11
+vuart_mmio
+R1
+R34
+!i10b 1
+!s100 U^?ig]Vnh8RX;0ZWani_f2
+R3
+I8HP8J@kI;51Od[KjfI8cH3
+R4
+S1
+R0
+R5
+8uart_mmio.v
+Fuart_mmio.v
+!i122 21
+L0 1 120
+R6
+r1
+!s85 0
+31
+R35
+Z37 !s107 uart_mmio.v|tb_uart.v|
+R36
+!i113 1
+o-sv
+R11

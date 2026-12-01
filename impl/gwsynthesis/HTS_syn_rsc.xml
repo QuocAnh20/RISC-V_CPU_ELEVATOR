@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="ibex_system_top" Register="118" Alu="49" Lut="121" Bsram="16" T_Register="2278(118)" T_Alu="216(49)" T_Lut="5295(121)" T_MULTADDALU18X18="1(0)" T_Bsram="16(16)">
+ <SubModule name="u_ibex_top" T_Register="1841(0)" T_Alu="66(0)" T_Lut="4648(0)" T_MULTADDALU18X18="1(0)">
+  <SubModule name="u_ibex_core" T_Register="849(0)" T_Alu="66(0)" T_Lut="3582(0)" T_MULTADDALU18X18="1(0)">
+   <SubModule name="if_stage_i" Register="82" Lut="8" T_Register="241(82)" T_Alu="34(0)" T_Lut="911(8)">
+    <SubModule name="gen_prefetch_buffer.prefetch_buffer_i" Register="16" Lut="89" T_Register="146(16)" T_Alu="31(0)" T_Lut="306(89)">
+     <SubModule name="fifo_i" Register="130" Alu="31" Lut="217" T_Register="130(130)" T_Alu="31(31)" T_Lut="217(217)"/>
+    </SubModule>
+    <SubModule name="compressed_decoder_i" Register="13" Alu="3" Lut="597" T_Register="13(13)" T_Alu="3(3)" T_Lut="597(597)"/>
+   </SubModule>
+   <SubModule name="id_stage_i" Register="69" Lut="145" T_Register="80(69)" T_Lut="217(145)">
+    <SubModule name="decoder_i" Lut="9" T_Lut="9(9)"/>
+    <SubModule name="controller_i" Register="11" Lut="63" T_Register="11(11)" T_Lut="63(63)"/>
+   </SubModule>
+   <SubModule name="ex_block_i" Lut="255" T_Register="75(0)" T_Alu="32(0)" T_Lut="830(255)" T_MULTADDALU18X18="1(0)">
+    <SubModule name="alu_i" Alu="32" Lut="340" T_Alu="32(32)" T_Lut="340(340)"/>
+    <SubModule name="gen_multdiv_fast.multdiv_i" Register="75" Lut="235" MULTADDALU18X18="1" T_Register="75(75)" T_Lut="235(235)" T_MULTADDALU18X18="1(1)"/>
+   </SubModule>
+   <SubModule name="load_store_unit_i" Register="66" Lut="83" T_Register="66(66)" T_Lut="83(83)"/>
+   <SubModule name="wb_stage_i" Lut="646" T_Lut="646(646)"/>
+   <SubModule name="cs_registers_i" Register="4" Lut="561" T_Register="387(4)" T_Lut="895(561)">
+    <SubModule name="u_mstatus_csr" Register="6" Lut="8" T_Register="6(6)" T_Lut="8(8)"/>
+    <SubModule name="u_mepc_csr" Register="31" T_Register="31(31)"/>
+    <SubModule name="u_mie_csr" Register="18" T_Register="18(18)"/>
+    <SubModule name="u_mscratch_csr" Register="32" T_Register="32(32)"/>
+    <SubModule name="u_mcause_csr" Register="7" T_Register="7(7)"/>
+    <SubModule name="u_mtval_csr" Register="32" T_Register="32(32)"/>
+    <SubModule name="u_mtvec_csr" Register="24" T_Register="24(24)"/>
+    <SubModule name="u_dcsr_csr" Register="8" Lut="8" T_Register="8(8)" T_Lut="8(8)"/>
+    <SubModule name="u_depc_csr" Register="31" T_Register="31(31)"/>
+    <SubModule name="u_dscratch0_csr" Register="32" T_Register="32(32)"/>
+    <SubModule name="u_dscratch1_csr" Register="32" T_Register="32(32)"/>
+    <SubModule name="mcycle_counter_i" Register="64" Lut="151" T_Register="64(64)" T_Lut="151(151)"/>
+    <SubModule name="minstret_counter_i" Register="64" Lut="164" T_Register="64(64)" T_Lut="164(164)"/>
+    <SubModule name="u_cpuctrlsts_part_csr" Register="2" Lut="3" T_Register="2(2)" T_Lut="3(3)"/>
+   </SubModule>
+  </SubModule>
+  <SubModule name="gen_regfile_ff.register_file_i" Register="992" Lut="1066" T_Register="992(992)" T_Lut="1066(1066)"/>
+ </SubModule>
+ <SubModule name="u_button_debounce" Register="92" Lut="160" T_Register="92(92)" T_Lut="160(160)"/>
+ <SubModule name="u_seg" Lut="5" T_Lut="5(5)"/>
+ <SubModule name="uart_inst" Register="99" Alu="31" Lut="120" T_Register="99(99)" T_Alu="31(31)" T_Lut="120(120)"/>
+ <SubModule name="u_stepper" Register="52" Lut="117" T_Register="52(52)" T_Lut="117(117)"/>
+ <SubModule name="u_buzzer" Register="15" Lut="28" T_Register="15(15)" T_Lut="28(28)"/>
+ <SubModule name="u_servo" Register="61" Alu="70" Lut="96" T_Register="61(61)" T_Alu="70(70)" T_Lut="96(96)"/>
+</Module>

@@ -1,0 +1,354 @@
+[
+ {
+  "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+  "InstLine" : 20,
+  "InstName" : "ibex_system_top",
+  "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+  "ModuleLine" : 20,
+  "ModuleName" : "ibex_system_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+    "InstLine" : 119,
+    "InstName" : "u_ibex_top",
+    "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_top.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "ibex_top",
+    "SubInsts" : [
+     {
+      "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_top.v",
+      "InstLine" : 254,
+      "InstName" : "core_clock_gate_i",
+      "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/prim_clock_gating.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "prim_clock_gating"
+     },
+     {
+      "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_top.v",
+      "InstLine" : 260,
+      "InstName" : "u_fetch_enable_buf",
+      "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/prim_buf.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "prim_buf"
+     },
+     {
+      "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_top.v",
+      "InstLine" : 315,
+      "InstName" : "u_ibex_core",
+      "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_core.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "ibex_core",
+      "SubInsts" : [
+       {
+        "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_core.v",
+        "InstLine" : 381,
+        "InstName" : "if_stage_i",
+        "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_if_stage.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "ibex_if_stage",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_if_stage.v",
+          "InstLine" : 309,
+          "InstName" : "gen_prefetch_buffer.prefetch_buffer_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_prefetch_buffer.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_prefetch_buffer",
+          "SubInsts" : [
+           {
+            "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_prefetch_buffer.v",
+            "InstLine" : 80,
+            "InstName" : "fifo_i",
+            "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_fetch_fifo.v",
+            "ModuleLine" : 1,
+            "ModuleName" : "ibex_fetch_fifo"
+           }
+          ]
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_if_stage.v",
+          "InstLine" : 361,
+          "InstName" : "compressed_decoder_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_compressed_decoder.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_compressed_decoder"
+         }
+        ]
+       },
+       {
+        "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_core.v",
+        "InstLine" : 473,
+        "InstName" : "id_stage_i",
+        "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_id_stage.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "ibex_id_stage",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_id_stage.v",
+          "InstLine" : 448,
+          "InstName" : "decoder_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_decoder.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_decoder"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_id_stage.v",
+          "InstLine" : 511,
+          "InstName" : "controller_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_controller.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_controller"
+         }
+        ]
+       },
+       {
+        "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_core.v",
+        "InstLine" : 598,
+        "InstName" : "ex_block_i",
+        "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_ex_block.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "ibex_ex_block",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_ex_block.v",
+          "InstLine" : 102,
+          "InstName" : "alu_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_alu.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_alu"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_ex_block.v",
+          "InstLine" : 147,
+          "InstName" : "gen_multdiv_fast.multdiv_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_multdiv_fast.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_multdiv_fast"
+         }
+        ]
+       },
+       {
+        "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_core.v",
+        "InstLine" : 632,
+        "InstName" : "load_store_unit_i",
+        "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_load_store_unit.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "ibex_load_store_unit"
+       },
+       {
+        "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_core.v",
+        "InstLine" : 669,
+        "InstName" : "wb_stage_i",
+        "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_wb_stage.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "ibex_wb_stage"
+       },
+       {
+        "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_core.v",
+        "InstLine" : 826,
+        "InstName" : "cs_registers_i",
+        "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+        "ModuleLine" : 1,
+        "ModuleName" : "ibex_cs_registers",
+        "SubInsts" : [
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 631,
+          "InstName" : "u_mstatus_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 643,
+          "InstName" : "u_mepc_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 659,
+          "InstName" : "u_mie_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 671,
+          "InstName" : "u_mscratch_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 683,
+          "InstName" : "u_mcause_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 695,
+          "InstName" : "u_mtval_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 707,
+          "InstName" : "u_mtvec_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 720,
+          "InstName" : "u_dcsr_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 732,
+          "InstName" : "u_depc_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 744,
+          "InstName" : "u_dscratch0_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 756,
+          "InstName" : "u_dscratch1_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 769,
+          "InstName" : "u_mstack_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 781,
+          "InstName" : "u_mstack_epc_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 793,
+          "InstName" : "u_mstack_cause_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 1014,
+          "InstName" : "mcycle_counter_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_counter.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_counter"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 1027,
+          "InstName" : "minstret_counter_i",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_counter.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_counter"
+         },
+         {
+          "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_cs_registers.v",
+          "InstLine" : 1255,
+          "InstName" : "u_cpuctrlsts_part_csr",
+          "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_csr.v",
+          "ModuleLine" : 1,
+          "ModuleName" : "ibex_csr"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_top.v",
+      "InstLine" : 383,
+      "InstName" : "gen_regfile_ff.register_file_i",
+      "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_register_file_ff.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "ibex_register_file_ff"
+     }
+    ]
+   },
+   {
+    "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+    "InstLine" : 321,
+    "InstName" : "u_button_debounce",
+    "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/button_mmio.v",
+    "ModuleLine" : 8,
+    "ModuleName" : "button_mmio"
+   },
+   {
+    "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+    "InstLine" : 351,
+    "InstName" : "u_seg",
+    "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/led_7_seg_mmio.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "led_7_seg_mmio"
+   },
+   {
+    "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+    "InstLine" : 372,
+    "InstName" : "uart_inst",
+    "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/uart_mmio.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "uart_mmio"
+   },
+   {
+    "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+    "InstLine" : 408,
+    "InstName" : "u_stepper",
+    "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/stepper_mmio.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "stepper_mmio"
+   },
+   {
+    "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+    "InstLine" : 424,
+    "InstName" : "u_buzzer",
+    "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/buzzer_mmio.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "buzzer_mmio"
+   },
+   {
+    "InstFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/ibex_system_top.v",
+    "InstLine" : 442,
+    "InstName" : "u_servo",
+    "ModuleFile" : "D:/Gowin/Gowin_V1.9.11.03_Education_x64/IDE/bin/FPGA/HTS_N12_11_5/src/servo_mmio.v",
+    "ModuleLine" : 13,
+    "ModuleName" : "servo_mmio"
+   }
+  ]
+ }
+]
