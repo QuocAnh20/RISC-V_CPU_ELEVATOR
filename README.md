@@ -141,4 +141,4 @@ Các phần mô phỏng nằm trong thư mục `sim/`. Thiết lập thư mục 
 ## Kết nối phần cứng & Vận hành
 
 1. **Nạp cấu hình:** Nạp bitstream đã tổng hợp lên board Tang Nano 9K.
-2. **Cấp nguồn:** Cấp nguồn riêng phù hợp cho driver động cơ bước và động cơ Servo; đảm bảo **nối chung Mass (GND)** giữa nguồn ngoài và board FPGA.
+2. **Cấp nguồn:** Cấp nguồn riêng phù hợp cho động cơ bước Stepper Motor và động cơ Servo; đảm bảo **nối chung Mass (GND)** giữa nguồn ngoài và board FPGA.
